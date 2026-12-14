@@ -1699,18 +1699,6 @@
                         selected: false
                     },
                     {
-                        id: 'lghub',
-                        name: 'Logitech G HUB',
-                        desc: 'Настройка чувствительности DPI, макросов и RGB-подсветки устройств Logitech G.',
-                        url: 'https://www.logitechg.com/en-eu/software/ghub',
-                        domain: 'logitechg.com',
-                        iconName: 'logitech',
-                        slug: 'logitechg',
-                        bg: '#00B8FC',
-                        wingetId: 'Logitech.GHUB',
-                        selected: false
-                    },
-                    {
                         id: 'afterburner',
                         name: 'MSI Afterburner',
                         desc: 'Мониторинг FPS и температур в играх (RTSS), разгон и андервольтинг видеокарты.',
@@ -1907,6 +1895,259 @@
                     {"id": "procexp", "name": "Process Explorer", "desc": "Продвинутый диспетчер задач от Sysinternals.", "url": "https://learn.microsoft.com/sysinternals/downloads/process-explorer", "domain": "learn.microsoft.com", "iconName": "procexp", "wingetId": "Microsoft.Sysinternals.ProcessExplorer", "selected": false},
                     {"id": "geek", "name": "Geek Uninstaller", "desc": "Портативный деинсталлятор с чисткой реестра.", "url": "https://geekuninstaller.com", "domain": "geekuninstaller.com", "iconName": "geek", "wingetId": "GeekUninstaller.GeekUninstaller", "selected": false},
                     {"id": "treesize", "name": "TreeSize Free", "desc": "Занятое место на диске в виде дерева папок.", "url": "https://www.jam-software.com/treesize_free", "domain": "www.jam-software.com", "iconName": "treesize", "wingetId": "JAMSoftware.TreeSize.Free", "selected": false}
+                ]
+            },
+            {
+                id: 'peripherals',
+                title: 'Периферия и хабы устройств',
+                shortTitle: 'Периферия',
+                accent: 'from-fuchsia-500 to-indigo-600',
+                icon: `<svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="6"/><path stroke-linecap="round" d="M12 7v4"/></svg>`,
+                items: [
+                    {
+                        id: 'razersynapse',
+                        name: 'Razer Synapse',
+                        desc: 'Хаб для мышек, клавиатур и гарнитур Razer: DPI, опрос 8KHz, макросы, звук THX и подсветка Chroma.',
+                        keywords: 'райзер райдзер razer synapse мышка клавиатура наушники гарнитура',
+                        url: 'https://www.razer.com/synapse-4',
+                        secondaryUrl: 'https://www.razer.com/synapse-3',
+                        secondaryLabel: 'Synapse 3',
+                        domain: 'razer.com',
+                        slug: 'razer',
+                        bg: '#44D62C',
+                        iconColor: '000000',
+                        wingetId: 'RazerInc.RazerInstaller.Synapse4',
+                        selected: false
+                    },
+                    {
+                        id: 'lghub',
+                        name: 'Logitech G HUB',
+                        desc: 'Настройка чувствительности DPI, макросов, микрофона Blue VO!CE и RGB-подсветки устройств Logitech G.',
+                        keywords: 'лоджитек логитек logitech g hub мышка клавиатура наушники гарнитура',
+                        url: 'https://www.logitechg.com/en-eu/software/ghub',
+                        domain: 'logitechg.com',
+                        slug: 'logitechg',
+                        bg: '#00B8FC',
+                        wingetId: 'Logitech.GHUB',
+                        selected: false
+                    },
+                    {
+                        id: 'logioptionsplus',
+                        name: 'Logi Options+',
+                        desc: 'Фирменный хаб для офисных и беспроводных мышек и клавиатур Logitech (серии MX, Pebble и др.).',
+                        keywords: 'лоджитек логитек logitech options мышка клавиатура',
+                        url: 'https://www.logitech.com/software/logi-options-plus.html',
+                        domain: 'logitech.com',
+                        slug: 'logitech',
+                        bg: '#00B8FC',
+                        wingetId: 'Logitech.OptionsPlus',
+                        selected: false
+                    },
+                    {
+                        id: 'steelseriesgg',
+                        name: 'SteelSeries GG',
+                        desc: 'Единый хаб Engine + Sonar + Moments для мышек, клавиатур и наушников SteelSeries.',
+                        keywords: 'стил сириес стилсириес steelseries gg engine sonar мышка клавиатура наушники гарнитура',
+                        url: 'https://steelseries.com/gg',
+                        domain: 'steelseries.com',
+                        slug: 'steelseries',
+                        bg: '#18181b',
+                        wingetId: 'SteelSeries.GG',
+                        selected: false
+                    },
+                    {
+                        id: 'atkhub',
+                        name: 'ATK HUB (ATK / VXE / VGN)',
+                        desc: 'Хаб и веб-драйвер для мышек и клавиатур ATK, VXE и VGN: 8KHz, DPI, Debounce, макросы и прошивка.',
+                        keywords: 'атк аткл atk v hub vxe vgn мышка клавиатура',
+                        url: 'https://www.atk.store/pages/atk-hub',
+                        secondaryUrl: 'https://hub.atk.pro/',
+                        secondaryLabel: 'Web Hub',
+                        domain: 'atk.store',
+                        bg: '#1f1635',
+                        wingetId: null,
+                        selected: false
+                    },
+                    {
+                        id: 'hyperxngenuity',
+                        name: 'HyperX NGENUITY',
+                        desc: 'Управление мышками Pulsefire, клавиатурами Alloy, микрофонами и гарнитурами HyperX Cloud.',
+                        keywords: 'хайперикс гиперх hyperx ngenuity мышка клавиатура наушники гарнитура микрофон',
+                        url: 'https://hyperx.com/pages/ngenuity',
+                        domain: 'hyperx.com',
+                        slug: 'hyperx',
+                        bg: '#E31837',
+                        wingetId: '9P1TBXR6QDCX',
+                        selected: false
+                    },
+                    {
+                        id: 'corsairicue',
+                        name: 'Corsair iCUE',
+                        desc: 'Центр управления мышками, клавиатурами, гарнитурами, СЖО и RGB-подсветкой Corsair.',
+                        keywords: 'корсар corsair icue мышка клавиатура наушники гарнитура',
+                        url: 'https://www.corsair.com/icue',
+                        domain: 'corsair.com',
+                        slug: 'corsair',
+                        bg: '#18181b',
+                        wingetId: 'Corsair.iCUE.5',
+                        selected: false
+                    },
+                    {
+                        id: 'armourycrate',
+                        name: 'ASUS Armoury Crate',
+                        desc: 'Фирменный хаб для периферии ASUS ROG / TUF (мышки, клавиатуры, гарнитуры) и синхронизации Aura Sync.',
+                        keywords: 'асус рог asus rog tuf armoury crate мышка клавиатура наушники гарнитура',
+                        url: 'https://rog.asus.com/armoury-crate/',
+                        domain: 'rog.asus.com',
+                        slug: 'asus',
+                        bg: '#FF0029',
+                        wingetId: null,
+                        selected: false
+                    },
+                    {
+                        id: 'msicenter',
+                        name: 'MSI Center',
+                        desc: 'Хаб MSI для игровой периферии Clutch / Vigor / Immerse, подсветки Mystic Light и режимов системы.',
+                        keywords: 'мси msi center mystic light мышка клавиатура наушники',
+                        url: 'https://www.msi.com/Landing/MSI-Center',
+                        domain: 'msi.com',
+                        slug: 'msi',
+                        bg: '#FF0000',
+                        wingetId: '9NVMNJCR03SQ',
+                        selected: false
+                    },
+                    {
+                        id: 'wootility',
+                        name: 'Wootility (Wooting)',
+                        desc: 'Настройка магнитных клавиатур Wooting: Rapid Trigger, точка срабатывания и профили клавиш.',
+                        keywords: 'вутинг wooting wootility клавиатура магнитная',
+                        url: 'https://wootility.io/',
+                        secondaryUrl: 'https://wooting.io/wootility',
+                        secondaryLabel: 'Скачать',
+                        domain: 'wooting.io',
+                        bg: '#1f1c18',
+                        wingetId: 'Wooting.Wootility',
+                        selected: false
+                    },
+                    {
+                        id: 'keychronlauncher',
+                        name: 'Keychron Launcher & VIA',
+                        desc: 'Веб-конфигуратор кастомных механических и магнитных клавиатур Keychron, QMK и VIA прямо в браузере.',
+                        keywords: 'кейхрон keychron launcher via qmk клавиатура',
+                        url: 'https://launcher.keychron.com/',
+                        secondaryUrl: 'https://usevia.app/',
+                        secondaryLabel: 'VIA',
+                        domain: 'keychron.com',
+                        bg: '#1c1917',
+                        wingetId: null,
+                        selected: false
+                    },
+                    {
+                        id: 'gloriouscore',
+                        name: 'Glorious CORE',
+                        desc: 'Хаб для мышек Model O / D и клавиатур GMMK: DPI, Debounce Time, переназначение клавиш и RGB.',
+                        keywords: 'глориус glorious core gmmk model o мышка клавиатура',
+                        url: 'https://www.gloriousgaming.com/pages/glorious-core',
+                        domain: 'gloriousgaming.com',
+                        bg: '#18181b',
+                        wingetId: null,
+                        selected: false
+                    },
+                    {
+                        id: 'lamzu',
+                        name: 'Lamzu Driver & Web Hub',
+                        desc: 'Драйверы и браузерный хаб для ультралёгких мышек Lamzu (Atlantis, Maya, Thorn, Paro).',
+                        keywords: 'ламзу lamzu atlantis maya thorn мышка',
+                        url: 'https://lamzu.com/pages/download',
+                        secondaryUrl: 'https://www.lamzu.net/',
+                        secondaryLabel: 'Web Hub',
+                        domain: 'lamzu.com',
+                        bg: '#171717',
+                        wingetId: null,
+                        selected: false
+                    },
+                    {
+                        id: 'pulsarfusion',
+                        name: 'Pulsar Fusion / Bibimbap',
+                        desc: 'ПО и веб-конфигуратор для игровых мышек и клавиатур Pulsar (X2, Xlite, PCMK).',
+                        keywords: 'пульсар pulsar fusion bibimbap x2 xlite мышка клавиатура',
+                        url: 'https://www.pulsar.gg/pages/downloads',
+                        secondaryUrl: 'https://bbb.pulsar.gg/',
+                        secondaryLabel: 'Web Hub',
+                        domain: 'pulsar.gg',
+                        bg: '#18181b',
+                        wingetId: null,
+                        selected: false
+                    },
+                    {
+                        id: 'bloody',
+                        name: 'A4Tech Bloody (Bloody7)',
+                        desc: 'Фирменный хаб для игровых мышек и клавиатур Bloody: настройка сенсора, макросов и подсветки.',
+                        keywords: 'блади a4tech bloody мышка клавиатура',
+                        url: 'https://www.bloody.com/en/download.php',
+                        domain: 'bloody.com',
+                        bg: '#7f1d1d',
+                        wingetId: null,
+                        selected: false
+                    },
+                    {
+                        id: 'redragon',
+                        name: 'Redragon Software',
+                        desc: 'Официальный раздел драйверов и программ настройки для мышек, клавиатур и гарнитур Redragon.',
+                        keywords: 'редрагон redragon мышка клавиатура наушники гарнитура',
+                        url: 'https://www.redragonzone.com/pages/download',
+                        domain: 'redragonzone.com',
+                        bg: '#991b1b',
+                        wingetId: null,
+                        selected: false
+                    },
+                    {
+                        id: 'elgatostreamdeck',
+                        name: 'Elgato Stream Deck',
+                        desc: 'Управление контроллерами Stream Deck, макросами, звуком Wave Link и сценами OBS.',
+                        keywords: 'эльгато elgato stream deck wave контроллер микрофон',
+                        url: 'https://www.elgato.com/downloads',
+                        domain: 'elgato.com',
+                        slug: 'elgato',
+                        bg: '#0055FF',
+                        wingetId: 'Elgato.StreamDeck',
+                        selected: false
+                    },
+                    {
+                        id: 'nzxtcam',
+                        name: 'NZXT CAM',
+                        desc: 'Управление периферией NZXT, подсветкой RGB, скоростью вентиляторов и мониторинг ПК.',
+                        keywords: 'нзхт nzxt cam мышка клавиатура подсветка',
+                        url: 'https://nzxt.com/software/cam',
+                        domain: 'nzxt.com',
+                        slug: 'nzxt',
+                        bg: '#6D28D9',
+                        wingetId: 'NZXT.CAM',
+                        selected: false
+                    },
+                    {
+                        id: 'openrgb',
+                        name: 'OpenRGB',
+                        desc: 'Лёгкий открытый хаб для синхронизации подсветки мышек, клавиатур и комплектующих без лишних служб.',
+                        keywords: 'openrgb подсветка rgb мышка клавиатура',
+                        url: 'https://openrgb.org/',
+                        domain: 'openrgb.org',
+                        iconName: 'openrgb',
+                        bg: '#1e1b4b',
+                        wingetId: 'OpenRGB.OpenRGB',
+                        selected: false
+                    },
+                    {
+                        id: 'signalrgb',
+                        name: 'SignalRGB',
+                        desc: 'Единый центр RGB-подсветки и макросов для устройств Razer, Logitech, Corsair, SteelSeries и др.',
+                        keywords: 'signalrgb подсветка rgb мышка клавиатура наушники',
+                        url: 'https://signalrgb.com/',
+                        domain: 'signalrgb.com',
+                        bg: '#172554',
+                        wingetId: 'WhirlwindFX.SignalRgb',
+                        selected: false
+                    }
                 ]
             },
             {
@@ -3046,6 +3287,7 @@
                     return (
                         item.name.toLowerCase().includes(searchQuery) ||
                         item.desc.toLowerCase().includes(searchQuery) ||
+                        (item.keywords && item.keywords.toLowerCase().includes(searchQuery)) ||
                         (item.wingetId && item.wingetId.toLowerCase().includes(searchQuery)) ||
                         section.title.toLowerCase().includes(searchQuery)
                     );
